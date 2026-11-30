@@ -12,13 +12,24 @@ After having this course it has given us even better vision as to how the BIM wo
 To be an BIM manager we would say that it's only experience that we are missing and experience working in the field of Ifc coding. The window information extraction script that we made gave us a nice vision into what the world of BIM could achieve and how easy it extracted data. For the future this would therefore be something that we would take into consideration when doing another LCA for a building project.
 
 ## Your process of developing the tutorial
-- Did the process of the course enable you to answer or define questions that you might need later for thesis?
-- Would you have preferred to have been given less choice in the use cases?
-- Was the number of tools for the course ok - should we have more or less? - if so which ones would you leave out?
+
+One of the main questions that we as a group had going into this course was:
+
+
+How would we be able to implement BIM in a LCA?
+
+
+After 13 weeks with this course it made it quite clear to us that yes you can. We were also quite surprised to see how easy it was to implement it when having the script done. This would therefore be something to keep in mind when we perhaps need it in the real life working world and perhaps in a upcoming thesis.
+By looking at the materials and therefore a bit more into LCA it was therefore the right amount of cases and the amount of tools for this course was also the perfect amount.
+
+
+
 
 ## (As a group) summary of the feedback you received on your tutorial
 - did the tool address the use case you identified?
 - What stage does the tool you created work in Advanced Building Design? ( Stage A, B, C and/ or D).
+The case that we wanted look into was to look into the GWP of the windows in a renovation project
+
 
 ## Your future for Advanced use of OpenBIM
 
