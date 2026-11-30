@@ -26,12 +26,16 @@ By looking at the materials and therefore a bit more into LCA it was therefore t
 
 
 ## (As a group) summary of the feedback you received on your tutorial
-- did the tool address the use case you identified?
-- What stage does the tool you created work in Advanced Building Design? ( Stage A, B, C and/ or D).
-The case that we wanted look into was to look into the GWP of the windows in a renovation project
+
+The case that we wanted look into was to look into the GWP of the windows in a renovation project. What our tool ended up doing was even better. It did not only give the total GWP of the windows it also gave us the amount, dimensions, types and even gave us a excel sheet with all of this information on. 
 
 
 ## Your future for Advanced use of OpenBIM
+
+- are you likely to use OpenBIM tools in your thesis?
+- are you likely to use OpenBIM tools in your professsional life in the next 10 years?
+
+
 
 ### August
 
@@ -40,11 +44,7 @@ The case that we wanted look into was to look into the GWP of the windows in a r
 
 
 ### Nikolaj
-
-
-## (August) Your future for Advanced use of OpenBIM
-- are you likely to use OpenBIM tools in your thesis?
-- are you likely to use OpenBIM tools in your professsional life in the next 10 years?
+I have been thinking a lot about how to make the LCA of an building easier to calculate because the current way is really annoying and takes an unnecessary long time to do. So yeah I have been thinking about doing a thesis investigating this problem. The same goes for my professional life especially now that BIM is just growing and growing each day and is probably the main tool to use in the future. 
 
 
 
@@ -59,8 +59,7 @@ The case that we wanted look into was to look into the GWP of the windows in a r
 
 
 ### Nikolaj
+The journey through A1-A5 have been quite the rollercoaster. It started easy by having to investigate a case and find a problem. Later it was to develop this tool. By talking and exchanging information with the other material group and in our own group it therefore became harder and harder because we came with so many good inputs and ideas as to what our script could do. In the end it was perhaps a bit too much but we got it done anyway and what we have made is something that I'm proud of. 
 
-
-### Delivery
 
 
