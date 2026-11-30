@@ -1,12 +1,15 @@
 # A5: Reflect
 
 ## Your learning experience for the concept you focused on.
-- Identify your own level at the beginning of this course and where you ended :
+
    
 ![image](https://github.com/timmcginley/41934/assets/3524250/76aa9086-ad7b-45d7-849d-ed4cfa3ae6de)
 
-- What else do you still need to learn? 
-- how you might use OpenBIM in the future?
+
+
+At the start of the course we felt quite new to the BIM world only having worked on it withing some courses. Mostly in the sense of using 3D modelling software such as Revit and having a single course showing the importance of having a BIM manager. 
+After having this course it has given us even better vision as to how the BIM world works but would still say that we are quite new and that there are still a lot of things to learn. By looking at the figure on top it would most likely be in the category "Self Learner".
+To be an BIM manager we would say that it's only experience that we are missing and experience working in the field of Ifc coding. The window information extraction script that we made gave us a nice vision into what the world of BIM could achieve and how easy it extracted data. For the future this would therefore be something that we would take into consideration when doing another LCA for a building project.
 
 ## Your process of developing the tutorial
 - Did the process of the course enable you to answer or define questions that you might need later for thesis?
