@@ -38,7 +38,9 @@ The case that we wanted look into was to look into the GWP of the windows in a r
 
 
 ### August
+I would definitely be open to incorporating OpenBIM tools into my thesis, although I would not necessarily want them to be the main focus. I find it particularly interesting how BIM can be used to gather, organise and export large amounts of information from a single model. However, I think it is extremely important that the model is structured and set up correctly from the beginning to ensure that information can be extracted and processed smoothly through code.
 
+I see the possibilities of working with this information as almost endless, especially when combining BIM with other software and analytical tools. Based on my experience with different programmes, I would be very interested in exploring how a single, well-structured model could be used to quickly extract and analyse information related to structural, architectural and environmental aspects of a building.
 
 ### Marcus
 
@@ -53,7 +55,17 @@ I have been thinking a lot about how to make the LCA of an building easier to ca
 
 
 ### August
+I joined the course a little late, in Week 4, but completed A1 individually before joining the group for the remainder of the semester.
 
+I found it very interesting to identify a problem within an existing renovation project and explore possible ways to solve it. As a group, we discovered that the building contained a large number of windows with relatively high GWP values. However, we later realised that not all windows were represented in the IFC model, making it difficult to determine which existing windows could potentially be reused in the renovation.
+
+We therefore explored this issue further during our tutorial by comparing the windows in the existing building with those in the newly designed renovation model. We discovered that the two models used different IfcElements to represent the windows. This meant that we had to develop a script capable of identifying all glazing elements in the building, regardless of how they were classified in the IFC model.
+
+Based on this, we developed our final code, which identifies all glazing elements in an IFC building and exports the results to an Excel spreadsheet. This allows the user to link the extracted window areas with GWP data per square metre and calculate the overall environmental impact of the building's glazing.
+
+There were several additional features we wanted to incorporate, such as automatically calculating the building's heated floor area and identifying which windows from the existing building had been retained in the renovation. However, we found these tasks quite challenging because the IFC model and the available building documentation lacked the necessary information.
+
+In the end, I was happy with what our code was able to achieve. I would definitely be able to reuse and further develop this tool. 
 
 ### Marcus
 
